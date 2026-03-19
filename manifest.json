@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "CapsLock Case Toggle",
+  "version": "1.0",
+  "description": "Select text and press CapsLock to toggle its case",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
